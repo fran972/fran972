@@ -6,7 +6,7 @@
 
 #### Sobre mí
 
-Soy un desarrollador de software en proceso con habilidades para el trabajo en equipo y la colaboración con otros miembros del equipo de desarrollo. Tengo la capacidad de resolver problemas complejos y tomar decisiones efectivas durante el proceso de desarrollo de software.Además, tengo la capacidad de aprender y adaptarme rápidamente a nuevas tecnologías y herramientas. Siempre busco diseñar soluciones innovadoras y eficientes que respondan a las necesidades del usuario.
+Soy un desarrollador de software en proceso con habilidades para el trabajo en equipo y la colaboración con otros miembros del equipo de desarrollo. Tengo la capacidad de resolver problemas complejos y tomar decisiones efectivas durante el proceso de desarrollo de software. Además, tengo la capacidad de aprender y adaptarme rápidamente a nuevas tecnologías y herramientas. Siempre busco diseñar soluciones innovadoras y eficientes que respondan a las necesidades del usuario.
 
 - 🔭 Actualmente trabajando en En un sistema de stock y gestión de ventas de manera autodidacta
 - 🌱 Profundizando en Aprendiendo sobre nuevas tecnologías, explorando la aplicación de IA en el desarrollo de software
